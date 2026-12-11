@@ -14,6 +14,7 @@ Open `PhonePe_Pulse_Dashboard.html` in Chrome, Edge, or another modern browser. 
 - `device_brand_quarter.csv`: state-quarter user counts by device brand. The source coverage ends in 2022 Q1.
 - `top_transaction_quarter.csv` and `top_user_quarter.csv`: cleaned versions of the supplied top entity extracts.
 - `data/raw/`: original six CSV extracts supplied with the project.
+- `docs/PHONEPE DATA VISUALISATION BADM.pdf`: original project brief supplied by the user.
 
 The transaction count and value fields are numeric. Transaction values use INR. The state and district identifiers are text labels with the original source spellings normalized to lowercase.
 
@@ -36,5 +37,7 @@ Use `state_quarter.csv`, `category_quarter.csv`, and `district_quarter.csv` as i
 Coverage is 2018 Q1 through 2022 Q4. Registered users are the sum of district registered-user counts and do not represent active users. Growth compares the same quarter with the prior year. The project brief's Drive link was not needed because the six CSV extracts were provided locally. The map in the HTML dashboard uses approximate state tile positions, not legal boundaries.
 
 For the findings and interpretation, see `Analysis_Findings.md`.
+
+The original project brief is preserved in `docs/` for reference. Its instructions are treated as requirements for the deliverable, separate from the user's request to publish this project.
 
 The source extracts are aggregated PhonePe Pulse data. The official PhonePe Pulse repository describes the data as available under the [Community Data License Agreement - Permissive - Version 2.0](https://github.com/PhonePe/pulse). This project preserves the supplied extracts and adds derived tables and visualizations.
